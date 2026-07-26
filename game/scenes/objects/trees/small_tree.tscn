@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c4chltmfxepjq"]
+
+[ext_resource type="Texture2D" uid="uid://cw2yideby034x" path="res://game/assets/objects/basic_grass_biome_things_1.png" id="1_yx4km"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4koq2"]
+radius = 4.0
+
+[node name="SmallTree" type="Sprite2D" unique_id=351783240]
+position = Vector2(0, -12)
+texture = ExtResource("1_yx4km")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1013446912]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=744420053]
+position = Vector2(0, 8)
+shape = SubResource("CircleShape2D_4koq2")
