@@ -4,6 +4,13 @@
 [ext_resource type="Script" uid="uid://ccy4bcb5b4cjv" path="res://game/scenes/objects/trees/large_tree.gd" id="2_p4un7"]
 [ext_resource type="PackedScene" uid="uid://bv5x6f3sr71rq" path="res://game/scenes/components/hurt_component.tscn" id="2_r1w71"]
 [ext_resource type="PackedScene" uid="uid://gpv4aeoxdb07" path="res://game/scenes/components/damage_component.tscn" id="3_p4un7"]
+[ext_resource type="Shader" uid="uid://d0pctivsy5dos" path="res://game/scenes/objects/trees/tree_shake.gdshader" id="4_p4un7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_p4un7"]
+resource_local_to_scene = true
+shader = ExtResource("4_p4un7")
+shader_parameter/shake_intensity = 0.0
+shader_parameter/shake_speed = 20.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4koq2"]
 atlas = ExtResource("1_7cp4d")
@@ -16,6 +23,7 @@ radius = 5.0990195
 size = Vector2(12, 25)
 
 [node name="large_tree" type="Sprite2D" unique_id=504228242]
+material = SubResource("ShaderMaterial_p4un7")
 texture = SubResource("AtlasTexture_4koq2")
 script = ExtResource("2_p4un7")
 

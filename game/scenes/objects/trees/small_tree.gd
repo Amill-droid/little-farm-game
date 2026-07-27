@@ -13,6 +13,12 @@ func _ready() -> void:
 	
 func on_hurt(hit_damage: int) -> void:
 	damage_component.apply_damage(hit_damage)
+	#shake when hit - call tree_shake shader
+	material.set_shader_parameter("shake_intensity", 0.5)
+	#print("shake")
+	await get_tree().create_timer(1.0).timeout
+	material.set_shader_parameter("shake_intensity", 0.0)
+	#print("stop shake")
 
 func on_max_damage_reached() -> void:
 	call_deferred("add_log_scene") # wait to add log until after queue free

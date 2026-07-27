@@ -1,9 +1,16 @@
 [gd_scene format=3 uid="uid://c4chltmfxepjq"]
 
+[ext_resource type="Shader" uid="uid://d0pctivsy5dos" path="res://game/scenes/objects/trees/tree_shake.gdshader" id="1_4yk2v"]
 [ext_resource type="Texture2D" uid="uid://cw2yideby034x" path="res://game/assets/objects/basic_grass_biome_things_1.png" id="1_yx4km"]
 [ext_resource type="PackedScene" uid="uid://bv5x6f3sr71rq" path="res://game/scenes/components/hurt_component.tscn" id="2_lkafc"]
 [ext_resource type="Script" uid="uid://b0abmcjgtvtd8" path="res://game/scenes/objects/trees/small_tree.gd" id="2_q3eqn"]
 [ext_resource type="PackedScene" uid="uid://gpv4aeoxdb07" path="res://game/scenes/components/damage_component.tscn" id="3_1bvec"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gol42"]
+resource_local_to_scene = true
+shader = ExtResource("1_4yk2v")
+shader_parameter/shake_intensity = 0.0
+shader_parameter/shake_speed = 20.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4koq2"]
 radius = 4.0
@@ -12,6 +19,7 @@ radius = 4.0
 size = Vector2(10, 22)
 
 [node name="SmallTree" type="Sprite2D" unique_id=351783240]
+material = SubResource("ShaderMaterial_gol42")
 position = Vector2(0, -12)
 texture = ExtResource("1_yx4km")
 region_enabled = true
