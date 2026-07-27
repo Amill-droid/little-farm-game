@@ -401,6 +401,7 @@ radius = 4.0
 radius = 3.1622777
 
 [node name="Player" type="CharacterBody2D" unique_id=1438318038]
+y_sort_enabled = true
 collision_layer = 2
 script = ExtResource("1_rtgl1")
 current_tool = 1
