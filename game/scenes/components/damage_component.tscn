@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://gpv4aeoxdb07"]
+
+[ext_resource type="Script" uid="uid://dwccpa21abe2u" path="res://game/scenes/components/damage_component.gd" id="1_8exhn"]
+
+[node name="DamageComponent" type="Node2D" unique_id=390722227]
+script = ExtResource("1_8exhn")

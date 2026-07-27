@@ -6,8 +6,8 @@ extends NodeState
 
 #set up inital hit component for hitting trees with axe
 func _ready() -> void:
-	hit_component_collision_shape.diabled = true
-	hit_component_collision_shape.posiion = Vector2(0 , 0);
+	hit_component_collision_shape.disabled = true
+	hit_component_collision_shape.position = Vector2(0 , 0);
 
 func _on_process(_delta : float) -> void:
 	pass
@@ -25,17 +25,31 @@ func _on_next_transitions() -> void:
 func _on_enter() -> void:
 	if player.player_direction == Vector2.UP:
 		animated_sprite_2D.play("chopping_back")
+		#when chopping, enable damage by enabling collision 
+		#shape behind player and setting shape position
+		hit_component_collision_shape.position = Vector2(0, -18)
 	elif player.player_direction == Vector2.DOWN:
 		animated_sprite_2D.play("chopping_front")
+		#when chopping, enable damage by enabling collision 
+		#shape in front of player and setting shape position
+		hit_component_collision_shape.position = Vector2(0, 3)
 	elif player.player_direction == Vector2.LEFT:
 		animated_sprite_2D.play("chopping_left")
+		#when chopping, enable damage by enabling collision 
+		#shape left and setting shape position
+		hit_component_collision_shape.position = Vector2(-9, 0)
 	elif player.player_direction == Vector2.RIGHT:
 		animated_sprite_2D.play("chopping_right")
+		#when chopping, enable damage by enabling collision 
+		#shape right and setting position
+		hit_component_collision_shape.position = Vector2(9, 0)
 	else:
 		animated_sprite_2D.play("chopping_front")
 		
 	#enable collision with hit shape for axe
-	hit_component_collision_shape.diabled = false
+	hit_component_collision_shape.disabled = false
 
 func _on_exit() -> void:
 	animated_sprite_2D.stop()
+	#on exit, disable collider with hit shape for axe
+	hit_component_collision_shape.disabled = true

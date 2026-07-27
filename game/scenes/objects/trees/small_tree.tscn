@@ -1,18 +1,35 @@
 [gd_scene format=3 uid="uid://c4chltmfxepjq"]
 
 [ext_resource type="Texture2D" uid="uid://cw2yideby034x" path="res://game/assets/objects/basic_grass_biome_things_1.png" id="1_yx4km"]
+[ext_resource type="PackedScene" uid="uid://bv5x6f3sr71rq" path="res://game/scenes/components/hurt_component.tscn" id="2_lkafc"]
+[ext_resource type="Script" uid="uid://b0abmcjgtvtd8" path="res://game/scenes/objects/trees/small_tree.gd" id="2_q3eqn"]
+[ext_resource type="PackedScene" uid="uid://gpv4aeoxdb07" path="res://game/scenes/components/damage_component.tscn" id="3_1bvec"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4koq2"]
 radius = 4.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4koq2"]
+size = Vector2(10, 22)
 
 [node name="SmallTree" type="Sprite2D" unique_id=351783240]
 position = Vector2(0, -12)
 texture = ExtResource("1_yx4km")
 region_enabled = true
 region_rect = Rect2(0, 0, 16, 32)
+script = ExtResource("2_q3eqn")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1013446912]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=744420053]
 position = Vector2(0, 8)
 shape = SubResource("CircleShape2D_4koq2")
+
+[node name="HurtComponent" parent="." unique_id=1691916845 instance=ExtResource("2_lkafc")]
+
+[node name="HurtComponentCollisionShape2D" type="CollisionShape2D" parent="HurtComponent" unique_id=1820540635]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_4koq2")
+debug_color = Color(0.8240365, 0.18680757, 0.8607398, 0.41960785)
+
+[node name="DamageComponent" parent="." unique_id=390722227 instance=ExtResource("3_1bvec")]
+max_damage = 3

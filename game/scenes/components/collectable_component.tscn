@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://d1vd4ix03crom"]
+
+[ext_resource type="Script" uid="uid://bwjgstyc3u8av" path="res://game/scenes/components/collectable_component.gd" id="1_0e4oc"]
+
+[node name="CollectableComponent" type="Area2D" unique_id=328255758]
+collision_layer = 32
+collision_mask = 2
+script = ExtResource("1_0e4oc")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
