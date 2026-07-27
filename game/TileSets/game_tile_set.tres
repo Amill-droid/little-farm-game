@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cw2yideby034x" path="res://game/assets/objects/basic_grass_biome_things_1.png" id="4_0d6xr"]
 [ext_resource type="PackedScene" uid="uid://c4chltmfxepjq" path="res://game/scenes/objects/trees/small_tree.tscn" id="6_vu357"]
 [ext_resource type="PackedScene" uid="uid://c3xfxi3mnm6yi" path="res://game/scenes/objects/trees/large_tree.tscn" id="7_pmbv5"]
+[ext_resource type="PackedScene" uid="uid://cgf4envpe5pl1" path="res://game/scenes/objects/rocks/rock.tscn" id="8_346f5"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_vu357"]
 resource_name = "Houses"
@@ -486,6 +487,10 @@ resource_name = "Trees"
 scenes/1/scene = ExtResource("6_vu357")
 scenes/2/scene = ExtResource("7_pmbv5")
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_ylyov"]
+resource_name = "Rocks"
+scenes/1/scene = ExtResource("8_346f5")
+
 [resource]
 terrain_set_0/mode = 0
 terrain_set_0/terrain_0/name = "Grass\\Terrain 0"
@@ -498,3 +503,4 @@ sources/3 = SubResource("TileSetAtlasSource_vu357")
 sources/4 = SubResource("TileSetAtlasSource_pmbv5")
 sources/0 = SubResource("TileSetScenesCollectionSource_vu357")
 sources/5 = SubResource("TileSetScenesCollectionSource_pmbv5")
+sources/6 = SubResource("TileSetScenesCollectionSource_ylyov")

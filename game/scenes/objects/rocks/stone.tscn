@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://deguo6vd7mjxm"]
+
+[ext_resource type="Texture2D" uid="uid://cw2yideby034x" path="res://game/assets/objects/basic_grass_biome_things_1.png" id="1_66xy4"]
+[ext_resource type="PackedScene" uid="uid://d1vd4ix03crom" path="res://game/scenes/components/collectable_component.tscn" id="2_q01r3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4koq2"]
+radius = 5.0
+
+[node name="stone" type="Sprite2D" unique_id=979453999]
+texture = ExtResource("1_66xy4")
+region_enabled = true
+region_rect = Rect2(114, 18, 10, 8)
+
+[node name="CollectableComponent" parent="." unique_id=328255758 instance=ExtResource("2_q01r3")]
+collectable_name = "stone"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent" unique_id=530411272]
+shape = SubResource("CircleShape2D_4koq2")
+debug_color = Color(0.1404297, 0.6259142, 0.46393412, 0.41960785)

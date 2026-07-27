@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cgf4envpe5pl1"]
+
+[ext_resource type="Texture2D" uid="uid://cw2yideby034x" path="res://game/assets/objects/basic_grass_biome_things_1.png" id="1_16qgk"]
+[ext_resource type="Script" uid="uid://bkh5w47x8u4tk" path="res://game/scenes/objects/rocks/rock.gd" id="2_74htq"]
+[ext_resource type="PackedScene" uid="uid://bv5x6f3sr71rq" path="res://game/scenes/components/hurt_component.tscn" id="2_x0u04"]
+[ext_resource type="PackedScene" uid="uid://gpv4aeoxdb07" path="res://game/scenes/components/damage_component.tscn" id="3_7yflo"]
+[ext_resource type="Shader" uid="uid://d0pctivsy5dos" path="res://game/scenes/objects/shake.gdshader" id="4_jy7ff"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jy7ff"]
+resource_local_to_scene = true
+shader = ExtResource("4_jy7ff")
+shader_parameter/shake_intensity = 0.0
+shader_parameter/shake_speed = 20.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4koq2"]
+radius = 6.0827627
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h7l2i"]
+radius = 8.0
+
+[node name="Rock" type="Sprite2D" unique_id=770067612]
+material = SubResource("ShaderMaterial_jy7ff")
+position = Vector2(0, -2)
+texture = ExtResource("1_16qgk")
+region_enabled = true
+region_rect = Rect2(128, 16, 16, 16)
+script = ExtResource("2_74htq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1232346837]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=423704443]
+visible = false
+shape = SubResource("CircleShape2D_4koq2")
+
+[node name="HurtComponent" parent="." unique_id=1691916845 instance=ExtResource("2_x0u04")]
+
+[node name="HurtComponentCollisionShape2D" type="CollisionShape2D" parent="HurtComponent" unique_id=544130543]
+visible = false
+shape = SubResource("CircleShape2D_h7l2i")
+debug_color = Color(0.6533831, 0.516384, 0.12657055, 0.41960785)
+
+[node name="DamageComponent" parent="." unique_id=390722227 instance=ExtResource("3_7yflo")]
+max_damage = 5

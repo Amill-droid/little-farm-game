@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://ccy4bcb5b4cjv" path="res://game/scenes/objects/trees/large_tree.gd" id="2_p4un7"]
 [ext_resource type="PackedScene" uid="uid://bv5x6f3sr71rq" path="res://game/scenes/components/hurt_component.tscn" id="2_r1w71"]
 [ext_resource type="PackedScene" uid="uid://gpv4aeoxdb07" path="res://game/scenes/components/damage_component.tscn" id="3_p4un7"]
-[ext_resource type="Shader" uid="uid://d0pctivsy5dos" path="res://game/scenes/objects/trees/tree_shake.gdshader" id="4_p4un7"]
+[ext_resource type="Shader" uid="uid://d0pctivsy5dos" path="res://game/scenes/objects/shake.gdshader" id="4_p4un7"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_p4un7"]
 resource_local_to_scene = true

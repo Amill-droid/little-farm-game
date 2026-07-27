@@ -3,7 +3,7 @@
 [ext_resource type="TileSet" uid="uid://dqvh8wps5wnl" path="res://game/TileSets/game_tile_set.tres" id="1_e3yob"]
 [ext_resource type="PackedScene" uid="uid://brc4uidmqaxss" path="res://game/scenes/character/player/player.tscn" id="2_gol42"]
 
-[node name="TestSceneTilemap" type="Node2D" unique_id=1132662432]
+[node name="TestSceneObjectsTrees" type="Node2D" unique_id=1132662432]
 
 [node name="GameTileMap" type="Node2D" parent="." unique_id=970021495]
 
