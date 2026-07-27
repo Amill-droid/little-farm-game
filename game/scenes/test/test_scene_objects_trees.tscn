@@ -16,7 +16,7 @@ tile_map_data = PackedByteArray("AAALAAgAAgABAAEAAAAMAAgAAgABAAEAAAANAAgAAgABAAE
 tile_set = ExtResource("1_e3yob")
 
 [node name="Trees" type="TileMapLayer" parent="GameTileMap" unique_id=1645244012]
-tile_map_data = PackedByteArray("AAAIAAkABQAAAAAAAQAMAAsABQAAAAAAAQAHAA4ABQAAAAAAAQAMABAABQAAAAAAAQAGAAoABQAAAAAAAQAKAAkABQAAAAAAAQA=")
+tile_map_data = PackedByteArray("AAAIAAkABQAAAAAAAQAMAAsABQAAAAAAAQAHAA4ABQAAAAAAAQAMABAABQAAAAAAAQAGAAoABQAAAAAAAQAKAAkABQAAAAAAAQAQAAsABQAAAAAAAgAPAAkABQAAAAAAAgAUAAoABQAAAAAAAgA=")
 tile_set = ExtResource("1_e3yob")
 
 [node name="Player" parent="." unique_id=1438318038 instance=ExtResource("2_gol42")]
