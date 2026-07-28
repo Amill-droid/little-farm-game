@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://bjcxi8hsysw1j"]
+
+[ext_resource type="Script" uid="uid://3llh3sl34jl8" path="res://game/scenes/character/chicken/chicken.gd" id="1_bwhme"]
+[ext_resource type="Texture2D" uid="uid://ce56y0qpyj76o" path="res://game/assets/characters/free_chicken_sprites.png" id="1_nb6rp"]
+[ext_resource type="Script" uid="uid://cn8w35fdqptnm" path="res://game/scripts/state_machine/node_state_machine.gd" id="2_scvfo"]
+[ext_resource type="Script" uid="uid://d0nmlwmi31v7v" path="res://game/scenes/character/chicken/idle_state.gd" id="3_bwhme"]
+[ext_resource type="Script" uid="uid://0debbpx7yd8a" path="res://game/scenes/character/chicken/walk_state.gd" id="4_scvfo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmvof"]
+atlas = ExtResource("1_nb6rp")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xfysa"]
+atlas = ExtResource("1_nb6rp")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nwro4"]
+atlas = ExtResource("1_nb6rp")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eag88"]
+atlas = ExtResource("1_nb6rp")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mi0io"]
+atlas = ExtResource("1_nb6rp")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8nyo"]
+atlas = ExtResource("1_nb6rp")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4koq2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmvof")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xfysa")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nwro4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eag88")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mi0io")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c8nyo")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4koq2"]
+radius = 4.1231055
+
+[node name="Chicken" type="CharacterBody2D" unique_id=948436937]
+y_sort_enabled = true
+script = ExtResource("1_bwhme")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1670331587]
+position = Vector2(0, -6)
+sprite_frames = SubResource("SpriteFrames_4koq2")
+animation = &"walk"
+autoplay = "idle"
+frame = 2
+frame_progress = 0.52966434
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1874543194]
+position = Vector2(0, -4)
+shape = SubResource("CircleShape2D_4koq2")
+
+[node name="State Machine" type="Node" parent="." unique_id=505268460 node_paths=PackedStringArray("initial_node_state")]
+script = ExtResource("2_scvfo")
+initial_node_state = NodePath("Idle")
+
+[node name="Idle" type="Node" parent="State Machine" unique_id=872716201 node_paths=PackedStringArray("character", "animated_sprite_2D")]
+script = ExtResource("3_bwhme")
+character = NodePath("../..")
+animated_sprite_2D = NodePath("../../AnimatedSprite2D")
+
+[node name="Walk" type="Node" parent="State Machine" unique_id=1128911778 node_paths=PackedStringArray("character", "animated_sprite_2D", "navigation_agent_2d")]
+script = ExtResource("4_scvfo")
+character = NodePath("../..")
+animated_sprite_2D = NodePath("../../AnimatedSprite2D")
+navigation_agent_2d = NodePath("../../NavigationAgent2D")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=969468200]
+avoidance_enabled = true
+radius = 5.0
