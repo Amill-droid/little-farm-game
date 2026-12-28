@@ -44,7 +44,7 @@ tile_map_data = PackedByteArray("AAAFAAYABwABAAAAAAAGAAYABwACAAMAAAAHAAYABwACAAM
 tile_set = ExtResource("1_msnip")
 
 [node name="Player" parent="." unique_id=1438318038 instance=ExtResource("3_7g0it")]
-position = Vector2(417, 209)
+position = Vector2(377, 226)
 
 [node name="Chickens" type="Node2D" parent="." unique_id=869550455]
 y_sort_enabled = true

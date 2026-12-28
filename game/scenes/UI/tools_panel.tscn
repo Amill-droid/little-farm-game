@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://3l0vg0rcaagn"]
+
+[ext_resource type="Theme" uid="uid://c20q28025cw66" path="res://game/scenes/UI/game_ui_theme.tres" id="1_tk5mu"]
+[ext_resource type="Script" uid="uid://q1um5ltkh174" path="res://game/scenes/UI/tools_panel.gd" id="2_76vss"]
+[ext_resource type="Texture2D" uid="uid://chtivob4xa6qp" path="res://game/assets/objects/basic_plants_one.png" id="2_hgbna"]
+
+[sub_resource type="Theme" id="Theme_4koq2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_76vss"]
+load_path = "res://.godot/imported/basic_tools_and_materials_one.png-ebbe8a856bc38567cb1e91e78712cc98.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_orurj"]
+atlas = SubResource("CompressedTexture2D_76vss")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r6r5a"]
+atlas = SubResource("CompressedTexture2D_76vss")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3rdbk"]
+load_path = "res://.godot/imported/basic_tools_and_materials_one.png-ebbe8a856bc38567cb1e91e78712cc98.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acqie"]
+atlas = SubResource("CompressedTexture2D_3rdbk")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3gw3"]
+atlas = ExtResource("2_hgbna")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_g84f1"]
+load_path = "res://.godot/imported/basic_plants_one.png-5570c171881780c2fc43ca8261a4d693.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1o74e"]
+atlas = SubResource("CompressedTexture2D_g84f1")
+region = Rect2(0, 16, 16, 16)
+
+[node name="ToolsPanel" type="PanelContainer" unique_id=677703926]
+offset_right = 78.0
+offset_bottom = 60.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_tk5mu")
+theme_type_variation = &"DarkWoodPanel"
+script = ExtResource("2_76vss")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=162349772]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1334065621]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ToolAxe" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1169963092]
+custom_minimum_size = Vector2(26, 26)
+custom_maximum_size = Vector2(26, 26)
+layout_mode = 2
+theme = SubResource("Theme_4koq2")
+theme_type_variation = &"ToolButton"
+theme_override_constants/outline_size = 0
+theme_override_constants/h_separation = 0
+theme_override_constants/icon_max_width = 0
+theme_override_constants/align_to_largest_stylebox = 0
+icon = SubResource("AtlasTexture_orurj")
+icon_alignment = 1
+
+[node name="ToolTilling" type="Button" parent="MarginContainer/HBoxContainer" unique_id=364277966]
+custom_minimum_size = Vector2(26, 26)
+custom_maximum_size = Vector2(26, 26)
+layout_mode = 2
+theme = SubResource("Theme_4koq2")
+theme_type_variation = &"ToolButton"
+theme_override_constants/outline_size = 0
+theme_override_constants/h_separation = 0
+theme_override_constants/icon_max_width = 0
+theme_override_constants/align_to_largest_stylebox = 0
+icon = SubResource("AtlasTexture_r6r5a")
+icon_alignment = 1
+
+[node name="ToolWateringCan" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1933707895]
+custom_minimum_size = Vector2(26, 26)
+custom_maximum_size = Vector2(26, 26)
+layout_mode = 2
+theme = SubResource("Theme_4koq2")
+theme_type_variation = &"ToolButton"
+theme_override_constants/outline_size = 0
+theme_override_constants/h_separation = 0
+theme_override_constants/icon_max_width = 0
+theme_override_constants/align_to_largest_stylebox = 0
+icon = SubResource("AtlasTexture_acqie")
+icon_alignment = 1
+
+[node name="ToolCorn" type="Button" parent="MarginContainer/HBoxContainer" unique_id=1010238923]
+custom_minimum_size = Vector2(26, 26)
+custom_maximum_size = Vector2(26, 26)
+layout_mode = 2
+theme = SubResource("Theme_4koq2")
+theme_type_variation = &"ToolButton"
+theme_override_constants/outline_size = 0
+theme_override_constants/h_separation = 0
+theme_override_constants/icon_max_width = 0
+theme_override_constants/align_to_largest_stylebox = 0
+icon = SubResource("AtlasTexture_i3gw3")
+icon_alignment = 1
+
+[node name="ToolTomato" type="Button" parent="MarginContainer/HBoxContainer" unique_id=194531390]
+custom_minimum_size = Vector2(26, 26)
+custom_maximum_size = Vector2(26, 26)
+layout_mode = 2
+theme = SubResource("Theme_4koq2")
+theme_type_variation = &"ToolButton"
+theme_override_constants/outline_size = 0
+theme_override_constants/h_separation = 0
+theme_override_constants/icon_max_width = 0
+theme_override_constants/align_to_largest_stylebox = 0
+icon = SubResource("AtlasTexture_1o74e")
+icon_alignment = 1
+
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolAxe" to="." method="_on_tool_axe_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolTilling" to="." method="_on_tool_tilling_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolWateringCan" to="." method="_on_tool_watering_can_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolCorn" to="." method="_on_tool_corn_pressed"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/ToolTomato" to="." method="_on_tool_tomato_pressed"]

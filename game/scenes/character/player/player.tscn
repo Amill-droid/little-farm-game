@@ -404,7 +404,6 @@ radius = 3.1622777
 y_sort_enabled = true
 collision_layer = 2
 script = ExtResource("1_rtgl1")
-current_tool = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1254933668]
 position = Vector2(0, -8)

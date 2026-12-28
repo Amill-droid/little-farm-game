@@ -1,0 +1,101 @@
+[gd_resource type="Theme" format=3 uid="uid://c20q28025cw66"]
+
+[ext_resource type="Texture2D" uid="uid://bjp646hccx2mo" path="res://game/assets/UI/Sprout Lands - UI Pack - Basic pack/basic_ui_sprite.png" id="1_kj6nw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h7l2i"]
+atlas = ExtResource("1_kj6nw")
+region = Rect2(201, 105, 30, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4koq2"]
+texture = SubResource("AtlasTexture_h7l2i")
+texture_margin_left = 7.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 7.0
+region_rect = Rect2(0, 0, 30, 30)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fu7om"]
+load_path = "res://.godot/imported/basic_ui_sprite.png-2ce2ed8a6dbac986af8573e7a14e1048.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_imyu6"]
+atlas = SubResource("CompressedTexture2D_fu7om")
+region = Rect2(11, 11, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n5562"]
+texture = SubResource("AtlasTexture_imyu6")
+texture_margin_left = 4.0
+texture_margin_top = 3.9916096
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+region_rect = Rect2(0, 0, 26, 28)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_867tg"]
+load_path = "res://.godot/imported/basic_ui_sprite.png-2ce2ed8a6dbac986af8573e7a14e1048.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmu7m"]
+atlas = SubResource("CompressedTexture2D_867tg")
+region = Rect2(11, 59, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_imyu6"]
+texture = SubResource("AtlasTexture_vmu7m")
+texture_margin_left = 4.0
+texture_margin_top = 3.9916096
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+region_rect = Rect2(0, 0, 26, 28)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kj6nw"]
+load_path = "res://.godot/imported/basic_ui_sprite.png-2ce2ed8a6dbac986af8573e7a14e1048.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_64nge"]
+atlas = SubResource("CompressedTexture2D_kj6nw")
+region = Rect2(11, 107, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_867tg"]
+texture = SubResource("AtlasTexture_64nge")
+texture_margin_left = 4.0
+texture_margin_top = 3.9916096
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+region_rect = Rect2(0, 0, 26, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_867tg"]
+atlas = ExtResource("1_kj6nw")
+region = Rect2(11, 155, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_64nge"]
+texture = SubResource("AtlasTexture_867tg")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+region_rect = Rect2(0, 0, 26, 28)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_64nge"]
+load_path = "res://.godot/imported/basic_ui_sprite.png-2ce2ed8a6dbac986af8573e7a14e1048.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fu7om"]
+atlas = SubResource("CompressedTexture2D_64nge")
+region = Rect2(11, 59, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vmu7m"]
+texture = SubResource("AtlasTexture_fu7om")
+texture_margin_left = 4.0
+texture_margin_top = 3.9916096
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+region_rect = Rect2(0, 0, 26, 28)
+
+[resource]
+DarkWoodPanel/base_type = &"PanelContainer"
+DarkWoodPanel/styles/panel = SubResource("StyleBoxTexture_4koq2")
+MarginContainer/constants/margin_bottom = 10
+MarginContainer/constants/margin_left = 10
+MarginContainer/constants/margin_right = 10
+MarginContainer/constants/margin_top = 10
+ToolButton/base_type = &"Button"
+ToolButton/styles/disabled = SubResource("StyleBoxTexture_n5562")
+ToolButton/styles/focus = SubResource("StyleBoxTexture_imyu6")
+ToolButton/styles/hover = SubResource("StyleBoxTexture_867tg")
+ToolButton/styles/normal = SubResource("StyleBoxTexture_64nge")
+ToolButton/styles/pressed = SubResource("StyleBoxTexture_vmu7m")
